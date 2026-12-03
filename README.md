@@ -107,6 +107,7 @@ Record and publish.
 - [AzuraCast/AzuraCast](https://github.com/AzuraCast/AzuraCast) ![stars](https://img.shields.io/github/stars/AzuraCast/AzuraCast?style=flat&label=%E2%98%85) - Self-hosted web radio management suite. _(AGPL-3.0)_
 - [libretime/libretime](https://github.com/libretime/libretime) ![stars](https://img.shields.io/github/stars/libretime/libretime?style=flat&label=%E2%98%85) - Open-source radio broadcasting software. _(AGPL-3.0)_
 - [mixxxdj/mixxx](https://github.com/mixxxdj/mixxx) ![stars](https://img.shields.io/github/stars/mixxxdj/mixxx?style=flat&label=%E2%98%85) - Free DJ software. _(check repo)_
+- [Yang-YTY123/asr-transcriber](https://github.com/Yang-YTY123/asr-transcriber) ![stars](https://img.shields.io/github/stars/Yang-YTY123/asr-transcriber?style=flat&label=%E2%98%85) - Offline Windows desktop transcription to text and SRT with Qwen3-ASR or faster-whisper.
 
 ## How to choose
 
