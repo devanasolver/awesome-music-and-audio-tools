@@ -41,6 +41,7 @@ Record, edit and mix.
 - [LMMS/lmms](https://github.com/LMMS/lmms) ![stars](https://img.shields.io/github/stars/LMMS/lmms?style=flat&label=%E2%98%85) - Cross-platform music production software. _(GPL-2.0)_
 - [Tracktion/tracktion_engine](https://github.com/Tracktion/tracktion_engine) ![stars](https://img.shields.io/github/stars/Tracktion/tracktion_engine?style=flat&label=%E2%98%85) - Open-source audio engine for building DAWs. _(check repo)_
 - [zrythm/zrythm](https://github.com/zrythm/zrythm) ![stars](https://img.shields.io/github/stars/zrythm/zrythm?style=flat&label=%E2%98%85) - Highly automated, modern digital audio workstation. _(check repo)_
+- [zzgtylor/WordCut](https://github.com/zzgtylor/WordCut) ![stars](https://img.shields.io/github/stars/zzgtylor/WordCut?style=flat&label=%E2%98%85) - Edit spoken audio by cutting words in a transcript, then export audio and retimed captions. Local editing needs no key (by the author). _(MIT)_
 
 ## Synths, samplers and drum machines
 

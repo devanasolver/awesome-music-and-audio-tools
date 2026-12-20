@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added zzgtylor/WordCut to DAWs and editors.
+
 ## 2026-10-18
 
 - First version: 36 verified repos in 8 categories.
