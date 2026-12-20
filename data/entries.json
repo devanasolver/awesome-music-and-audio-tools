@@ -286,5 +286,13 @@
     "license": "NOASSERTION",
     "verified": "2026-10-18",
     "last_commit": "2025-11-04"
+  },
+  {
+    "repo": "zzgtylor/WordCut",
+    "category": "daw",
+    "description": "Edit spoken audio by cutting words in a transcript, then export audio and retimed captions. Local editing needs no key (by the author).",
+    "license": "MIT",
+    "verified": "2026-12-20",
+    "last_commit": "2026-12-20"
   }
 ]
