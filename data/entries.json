@@ -286,5 +286,13 @@
     "license": "NOASSERTION",
     "verified": "2026-10-18",
     "last_commit": "2025-11-04"
+  },
+  {
+    "repo": "AceDataCloud/ProducerMCP",
+    "category": "ai",
+    "description": "Extend a track at a timestamp or replace a selected section through the metered Ace Data Cloud API (by the author).",
+    "license": "MIT",
+    "verified": "2026-12-21",
+    "last_commit": "2026-12-15"
   }
 ]

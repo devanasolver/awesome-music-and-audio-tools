@@ -73,6 +73,7 @@ Code that makes music.
 
 Separation, transcription and generation. Check model licenses.
 
+- [AceDataCloud/ProducerMCP](https://github.com/AceDataCloud/ProducerMCP) ![stars](https://img.shields.io/github/stars/AceDataCloud/ProducerMCP?style=flat&label=%E2%98%85) - Extend a track at a timestamp or replace a selected section through the metered Ace Data Cloud API (by the author). _(MIT)_
 - [deezer/spleeter](https://github.com/deezer/spleeter) ![stars](https://img.shields.io/github/stars/deezer/spleeter?style=flat&label=%E2%98%85) - Music source separation library with pretrained models. _(MIT)_
 - [facebookresearch/audiocraft](https://github.com/facebookresearch/audiocraft) ![stars](https://img.shields.io/github/stars/facebookresearch/audiocraft?style=flat&label=%E2%98%85) - Library for audio and music generation research. Check model licenses. _(MIT)_
 - [openai/whisper](https://github.com/openai/whisper) ![stars](https://img.shields.io/github/stars/openai/whisper?style=flat&label=%E2%98%85) - General-purpose speech recognition model. _(MIT)_
